@@ -1,0 +1,17 @@
+# .gitignore for .NET projects
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+.vscode/
+*.swp
+*.DS_Store
+*.vs/
+*.log
+*.ncrunch*
+*.localhistory/
+*.idea/
+*.vsconfig
